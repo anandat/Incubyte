@@ -3,6 +3,6 @@ class StringCalculator {
     if (numbers.isEmpty) {
       return 0;
     }
-    return numbers.split(',').map(int.parse).reduce((a, b) => a + b);
+    return numbers.split(RegExp(r'[,\n]')).map(int.parse).reduce((a, b) => a + b);
   }
 }
