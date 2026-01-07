@@ -26,4 +26,9 @@ void main() {
     final calculator = StringCalculator();
     expect(calculator.add("1\n2,3"), 6);
   });
+
+  test('should support different delimiters', () {
+    final calculator = StringCalculator();
+    expect(calculator.add("//;\n1;2"), 3);
+  });
 }
