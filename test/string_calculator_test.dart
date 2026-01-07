@@ -6,4 +6,9 @@ void main() {
     final calculator = StringCalculator();
     expect(calculator.add(""), 0);
   });
+
+  test('should return number for single number string', () {
+    final calculator = StringCalculator();
+    expect(calculator.add("1"), 1);
+  });
 }
