@@ -1,5 +1,8 @@
 class StringCalculator {
   int add(String numbers) {
-    throw UnimplementedError();
+    if (numbers.isEmpty) {
+      return 0;
+    }
+    return 0;
   }
 }
