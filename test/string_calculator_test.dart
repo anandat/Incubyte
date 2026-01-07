@@ -11,4 +11,9 @@ void main() {
     final calculator = StringCalculator();
     expect(calculator.add("1"), 1);
   });
+
+  test('should return sum of two numbers', () {
+    final calculator = StringCalculator();
+    expect(calculator.add("1,5"), 6);
+  });
 }
