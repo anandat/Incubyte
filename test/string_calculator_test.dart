@@ -31,4 +31,14 @@ void main() {
     final calculator = StringCalculator();
     expect(calculator.add("//;\n1;2"), 3);
   });
+
+  test('should throw exception for negative number', () {
+    final calculator = StringCalculator();
+    expect(() => calculator.add("-1"), throwsA(predicate((e) => e is Exception && e.toString() == 'Exception: negative numbers not allowed -1')));
+  });
+
+  test('should throw exception for multiple negative numbers', () {
+    final calculator = StringCalculator();
+    expect(() => calculator.add("-1,-2,3"), throwsA(predicate((e) => e is Exception && e.toString() == 'Exception: negative numbers not allowed -1, -2')));
+  });
 }
